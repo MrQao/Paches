@@ -22,3 +22,11 @@ MemoryCaptures/
 *.unityproj
 *.user
 *.userprefs
+# Local companion service
+local-service/.venv/
+local-service/models/
+local-service/__pycache__/
+local-service/cache/
+local-service/.env
+companion-settings.json
+unity-validation*.log

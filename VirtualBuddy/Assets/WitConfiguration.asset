@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae5a46bda3295124c99b0e6537ac7252, type: 3}
   m_Name: WitConfiguration
   m_EditorClassIdentifier: 
-  _clientAccessToken: 2K5OHGCDCH7E3MQA5C5ANOXJ4ESYQZFV
+  _clientAccessToken:
   editorVersionTag: 
   buildVersionTag: 
   _appInfo:

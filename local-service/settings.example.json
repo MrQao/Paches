@@ -1,0 +1,10 @@
+{
+  "serviceUrl": "http://127.0.0.1:8765",
+  "serviceToken": "",
+  "language": "zh",
+  "speechLanguageVersion": 1,
+  "showSubtitles": true,
+  "wakeWordEnabled": true,
+  "desktopMode": true,
+  "memoryRecallThreshold": 0.45
+}

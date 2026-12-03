@@ -21,6 +21,8 @@ public class AnCtrl : MonoBehaviour
 
     public void PlayerAn(string m_name)
     {
-        player.SetTrigger(m_name);
+        var presentation = FindObjectOfType<CompanionPresentation>();
+        if (presentation && presentation.PhysicalGesture(player, m_name)) return;
+        if (player) player.SetTrigger(m_name);
     }
 }

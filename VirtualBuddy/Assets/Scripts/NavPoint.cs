@@ -5,7 +5,8 @@ using UnityEngine;
 public class NavPoint : MonoBehaviour
 {
     public string pointName;
-    public string animTriggerName; // ¶¯»­TriggerÃû
+    [HideInInspector] public bool followsPlayer;
+    public string animTriggerName; // ï¿½ï¿½ï¿½ï¿½Triggerï¿½ï¿½
     public float waitAfterArrival = 0f;
-    public Transform lookAtTarget;   // ¿ÉÑ¡£ºµ½µãºó³¯ÏòË­
+    public Transform lookAtTarget;   // ï¿½ï¿½Ñ¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë­
 }

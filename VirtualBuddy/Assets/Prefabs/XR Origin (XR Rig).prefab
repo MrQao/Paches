@@ -492,6 +492,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Eat
+  followsPlayer: 0
   animTriggerName: chifan
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -592,6 +593,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: ThatHurts
+  followsPlayer: 0
   animTriggerName: ku
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -1358,6 +1360,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: MyBad
+  followsPlayer: 0
   animTriggerName: simimasai
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -1458,6 +1461,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Wait
+  followsPlayer: 0
   animTriggerName: EndAction
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -1558,6 +1562,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Hello
+  followsPlayer: 0
   animTriggerName: huishou
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -1658,6 +1663,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Relax
+  followsPlayer: 0
   animTriggerName: zuo
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -1758,6 +1764,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Chill
+  followsPlayer: 0
   animTriggerName: EndAction
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -1992,6 +1999,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Play
+  followsPlayer: 0
   animTriggerName: momo
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2092,6 +2100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: beimomo
+  followsPlayer: 0
   animTriggerName: beimomo
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2192,6 +2201,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Sad
+  followsPlayer: 0
   animTriggerName: ku
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2292,6 +2302,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: SnakeTime
+  followsPlayer: 0
   animTriggerName: chifan
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2392,6 +2403,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: User
+  followsPlayer: 0
   animTriggerName: shengqi
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2492,6 +2504,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Yay
+  followsPlayer: 0
   animTriggerName: happy
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2592,6 +2605,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Bye
+  followsPlayer: 0
   animTriggerName: huishou
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2692,6 +2706,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Happy
+  followsPlayer: 0
   animTriggerName: happy
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2826,6 +2841,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Sit
+  followsPlayer: 0
   animTriggerName: zuo
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -2926,6 +2942,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Sorry
+  followsPlayer: 0
   animTriggerName: simimasai
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -3026,6 +3043,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Toy
+  followsPlayer: 0
   animTriggerName: momo
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -3126,6 +3144,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Hi
+  followsPlayer: 0
   animTriggerName: huishou
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -3483,6 +3502,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: User
+  followsPlayer: 0
   animTriggerName: maimeng
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}
@@ -4248,6 +4268,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pointName: Mad
+  followsPlayer: 0
   animTriggerName: shengqi
   waitAfterArrival: 10
   lookAtTarget: {fileID: 1426858272878401149}

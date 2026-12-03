@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class FoodConsuming : MonoBehaviour
@@ -7,53 +5,55 @@ public class FoodConsuming : MonoBehaviour
     private NavPointSystem navPointSystem;
     public NavPoint navEat;
     public NavPoint navPlay;
+    public float pickupDistance = 1.2f;
+    private NavPoint pickupPoint;
     private AudioSource charAudio;
     public AudioClip ChewingAudioClip;
     public AudioClip LaughingAudioClip;
-
-    private void Awake()
+    private void Awake() { navPointSystem = FindObjectOfType<NavPointSystem>(); charAudio = GetComponent<AudioSource>(); }
+    private void Update()
     {
-        navPointSystem = FindObjectOfType<NavPointSystem>();
-        charAudio = GetComponent<AudioSource>();
+        // Also handle stationary objects: pickup must not require a new trigger entry.
+        for (int i = SpawnPrefab.SpawnedItems.Count - 1; i >= 0; i--)
+        {
+            var item = SpawnPrefab.SpawnedItems[i];
+            if (!item) { SpawnPrefab.SpawnedItems.RemoveAt(i); continue; }
+            if (TryPickup(item)) break;
+        }
     }
-
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerStay(Collider other)
     {
-        // 如果对方也是 Trigger，直接 return
         if (other.isTrigger) return;
-
-        // 如果被角色碰到，就“吃掉”
-        if (other.gameObject.CompareTag("Food"))
+        var item = other.attachedRigidbody ? other.attachedRigidbody.gameObject : other.gameObject;
+        if (item.CompareTag("Food") || item.CompareTag("Toy")) TryPickup(item);
+    }
+    private bool TryPickup(GameObject item)
+    {
+        if (!item.activeInHierarchy || !navPointSystem) return false;
+        navPointSystem.EnsureReferences();
+        var actor = navPointSystem.charactertf;
+        if (!actor || Vector3.Distance(actor.position + Vector3.up * 0.8f, item.transform.position) > Mathf.Max(0.1f, pickupDistance)) return false;
+        if (!navPointSystem.SupportsGesture("happy")) return false;
+        if (!pickupPoint)
         {
-            navPointSystem.GoToItem(navEat);
-            charAudio.PlayOneShot(ChewingAudioClip);
-            // TODO: 增加分数/回血/动画
-            Destroy(other.gameObject);
+            var anchor = new GameObject("Paches Pickup Celebration");
+            anchor.transform.SetParent(navPointSystem.transform, false);
+            pickupPoint = anchor.AddComponent<NavPoint>();
+            pickupPoint.pointName = "Pickup";
+            pickupPoint.animTriggerName = "happy";
+            pickupPoint.waitAfterArrival = 3f;
         }
-
-        if (other.gameObject.CompareTag("Toy"))
-        {
-            navPointSystem.GoToItem(navPlay);
-            charAudio.PlayOneShot(LaughingAudioClip);
-
-            // 找到并关闭所有 Trigger 类型的 Collider
-            Collider[] colliders = other.GetComponents<Collider>();
-            foreach (var col in colliders)
-            {
-                col.enabled = false;
-            }
-
-            Rigidbody rb = other.GetComponent<Rigidbody>();
-            if (rb != null)
-            {
-                rb.isKinematic = true;   // 关闭物理模拟
-                rb.useGravity = false;   // 关闭重力
-            }
-
-            // 3 秒后销毁
-            Destroy(other.gameObject, 3f);
-
-            // TODO: 增加分数/回血/动画
-        }
+        pickupPoint.transform.position = navPointSystem.agent.transform.position;
+        if (!navPointSystem.TryGoToItem(pickupPoint)) return false;
+        bool toy = item.CompareTag("Toy") || (!item.CompareTag("Food") && item.GetComponent<FoodDetection>() == null);
+        CompanionMemory.Current.RecordInteraction(toy);
+        var presentation = FindObjectOfType<CompanionPresentation>();
+        if (presentation) presentation.NotifyInteraction("Paches picked up an item and celebrated");
+        if (charAudio && LaughingAudioClip) charAudio.PlayOneShot(LaughingAudioClip);
+        // Disable immediately so multiple colliders cannot grant the same item twice.
+        item.SetActive(false);
+        SpawnPrefab.SpawnedItems.Remove(item);
+        Destroy(item);
+        return true;
     }
 }

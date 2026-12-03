@@ -1,0 +1,125 @@
+{
+  "note": "24个人工标注的句子匹配样本，用于初始阈值对比；不是实际玩家日志，也不是独立泛化评测。相关定义：该句能直接帮助回答查询，而不只是共享话题。",
+  "cases": [
+    {
+      "query": "乌龙茶",
+      "sentence": "我喜欢乌龙茶。",
+      "relevant": true
+    },
+    {
+      "query": "周六爬山",
+      "sentence": "我打算周六去爬山。",
+      "relevant": true
+    },
+    {
+      "query": "小猫叫什么",
+      "sentence": "我家小猫叫团子。",
+      "relevant": true
+    },
+    {
+      "query": "生日九月",
+      "sentence": "我的生日是九月三日。",
+      "relevant": true
+    },
+    {
+      "query": "花生过敏",
+      "sentence": "我对花生过敏。",
+      "relevant": true
+    },
+    {
+      "query": "晚上不喝茶",
+      "sentence": "我最近晚上不喝茶。",
+      "relevant": true
+    },
+    {
+      "query": "蓝色围巾",
+      "sentence": "我最喜欢那条蓝色围巾。",
+      "relevant": true
+    },
+    {
+      "query": "考试紧张",
+      "sentence": "明天考试，我有一点紧张。",
+      "relevant": true
+    },
+    {
+      "query": "周末去看海",
+      "sentence": "我准备周末去看海。",
+      "relevant": true
+    },
+    {
+      "query": "乌龙茶",
+      "sentence": "用户说自己爱喝乌龙茶。",
+      "relevant": true
+    },
+    {
+      "query": "tea",
+      "sentence": "I prefer tea in the morning.",
+      "relevant": true
+    },
+    {
+      "query": "北京工作",
+      "sentence": "我现在在北京工作。",
+      "relevant": true
+    },
+    {
+      "query": "乌龙茶",
+      "sentence": "我的电脑显卡坏了。",
+      "relevant": false
+    },
+    {
+      "query": "喜欢什么游戏",
+      "sentence": "我喜欢乌龙茶。",
+      "relevant": false
+    },
+    {
+      "query": "周六吃什么",
+      "sentence": "我打算周六去爬山。",
+      "relevant": false
+    },
+    {
+      "query": "猫粮怎么买",
+      "sentence": "我家小猫叫团子。",
+      "relevant": false
+    },
+    {
+      "query": "生日礼物",
+      "sentence": "我的生日是九月三日。",
+      "relevant": false
+    },
+    {
+      "query": "花生怎么种",
+      "sentence": "我对花生过敏。",
+      "relevant": false
+    },
+    {
+      "query": "晚上天气",
+      "sentence": "我最近晚上不喝茶。",
+      "relevant": false
+    },
+    {
+      "query": "蓝色屏幕故障",
+      "sentence": "我最喜欢那条蓝色围巾。",
+      "relevant": false
+    },
+    {
+      "query": "考试报名",
+      "sentence": "明天考试，我有一点紧张。",
+      "relevant": false
+    },
+    {
+      "query": "周末加班",
+      "sentence": "我准备周末去看海。",
+      "relevant": false
+    },
+    {
+      "query": "北京天气",
+      "sentence": "我现在在北京工作。",
+      "relevant": false
+    },
+    {
+      "query": "怎么了",
+      "sentence": "我喜欢乌龙茶。",
+      "relevant": false
+    }
+  ]
+}

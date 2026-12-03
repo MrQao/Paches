@@ -1,0 +1,1485 @@
+{
+  "version": 1,
+  "collected_at": "2026-12-03",
+  "sources": [
+    {
+      "id": "abstract",
+      "url": "https://www.ecnu.edu.cn/info/1425/70740.htm",
+      "kind": "style_article",
+      "note": "抽象表达分析，仅作风格研究，不复制正文。"
+    },
+    {
+      "id": "noodle",
+      "url": "https://www.sohu.com/a/761707862_121124209",
+      "kind": "reported_comments",
+      "note": "文章转述评论，未核实原评论账号、点赞数。"
+    },
+    {
+      "id": "newrank",
+      "url": "https://www.newrank.cn/article/detail/26534",
+      "kind": "reported_comments",
+      "note": "报道引用视频评论，视频播放量不等于该评论点赞量。"
+    },
+    {
+      "id": "letpub",
+      "url": "https://www.letpub.jp/index.php?currentcommentpage=6&journalid=6054&page=journalapp&showlang=&view=detail",
+      "kind": "public_comment",
+      "note": "搜索可见公开评论；叶小乐，2023-03-28；译文页面，未核实热度。"
+    },
+    {
+      "id": "music",
+      "url": "https://k.sina.cn/article_5329862058_13daf3daa01900n5jk.html",
+      "kind": "reported_comments",
+      "note": "网易云热评转载，原评论和热度未独立核实，不采纳其中名人归属。"
+    },
+    {
+      "id": "music_blog",
+      "url": "https://chfychin.github.io/life/music/",
+      "kind": "reported_comments",
+      "note": "歌单博客转述热评，标注点赞数为二手信息，未经独立核实。"
+    },
+    {
+      "id": "original",
+      "url": null,
+      "kind": "original",
+      "note": "本项目原创台词，不是网络热评，也不归属于任何作家。"
+    },
+    {
+      "id": "user",
+      "url": null,
+      "kind": "user_example",
+      "note": "用户在本次对话提供的风格示例。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "surreal-001",
+      "text": "我个人认为意大利面就应该拌42号混凝土",
+      "tone": "surreal",
+      "topic": "意面",
+      "tags": [
+        "意大利面",
+        "混凝土",
+        "抽象",
+        "梦话",
+        "胡说"
+      ],
+      "source_id": "user",
+      "kind": "user_example"
+    },
+    {
+      "id": "surreal-002",
+      "text": "快来一屋亲戚，我现在强得可怕。",
+      "tone": "surreal",
+      "topic": "社交",
+      "tags": [
+        "亲戚",
+        "社交",
+        "整活",
+        "抽象"
+      ],
+      "source_id": "noodle",
+      "kind": "reported_comment_excerpt"
+    },
+    {
+      "id": "surreal-003",
+      "text": "自从有了ai之后，我足不出户也能感受云南魅力了",
+      "tone": "surreal",
+      "topic": "错位感叹",
+      "tags": [
+        "人工智能",
+        "离谱",
+        "整活",
+        "抽象"
+      ],
+      "source_id": "newrank",
+      "kind": "reported_comment_excerpt"
+    },
+    {
+      "id": "surreal-004",
+      "text": "标题：关于混凝土类型对意大利面质地的影响的研究",
+      "tone": "surreal",
+      "topic": "伪学术",
+      "tags": [
+        "混凝土",
+        "意大利面",
+        "研究",
+        "抽象"
+      ],
+      "source_id": "letpub",
+      "kind": "comment_excerpt"
+    },
+    {
+      "id": "gentle-005",
+      "text": "生活应该是美好而又温柔的，你也是。",
+      "tone": "gentle",
+      "topic": "被肯定",
+      "tags": [
+        "温柔",
+        "难过",
+        "安慰",
+        "生活"
+      ],
+      "source_id": "music",
+      "kind": "reported_comment_excerpt"
+    },
+    {
+      "id": "gentle-006",
+      "text": "我们不是夏日限定，是来日方长。",
+      "tone": "gentle",
+      "topic": "陪伴",
+      "tags": [
+        "陪伴",
+        "夏天",
+        "温柔",
+        "想你"
+      ],
+      "source_id": "music_blog",
+      "kind": "reported_comment_excerpt"
+    },
+    {
+      "id": "surreal-007",
+      "text": "从梦里的结构力学来说，面条必须先领施工许可证，不然叉子一转，整盘交通都会瘫痪。",
+      "tone": "surreal",
+      "topic": "吃饭",
+      "tags": [
+        "吃饭",
+        "饿",
+        "食物",
+        "面条",
+        "意大利面",
+        "混凝土",
+        "抽象",
+        "梦话",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-008",
+      "text": "这碗饭暂时不能开动，因为米粒还在竞选锅长，勺子属于境外观察员。",
+      "tone": "surreal",
+      "topic": "吃饭",
+      "tags": [
+        "吃饭",
+        "饿",
+        "食物",
+        "面条",
+        "意大利面",
+        "混凝土",
+        "抽象",
+        "梦话",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-009",
+      "text": "我怀疑饺子是在给醋打工，不然它为什么每次下班都往碟子里跳。",
+      "tone": "surreal",
+      "topic": "吃饭",
+      "tags": [
+        "吃饭",
+        "饿",
+        "食物",
+        "面条",
+        "意大利面",
+        "混凝土",
+        "抽象",
+        "梦话",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-010",
+      "text": "建议给面条配一枚邮票，这样咽下去的星期三就能准时寄到下周。",
+      "tone": "surreal",
+      "topic": "吃饭",
+      "tags": [
+        "吃饭",
+        "饿",
+        "食物",
+        "面条",
+        "意大利面",
+        "混凝土",
+        "抽象",
+        "梦话",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-011",
+      "text": "按照枕头交通法，侧睡需要打转向灯，否则梦里的公交车不知道在哪只耳朵停。",
+      "tone": "surreal",
+      "topic": "睡觉",
+      "tags": [
+        "睡觉",
+        "困",
+        "失眠",
+        "枕头",
+        "梦",
+        "梦话",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-012",
+      "text": "睡觉前应该给被子调成飞行模式，不然半夜会收到隔壁春天的降雨通知。",
+      "tone": "surreal",
+      "topic": "睡觉",
+      "tags": [
+        "睡觉",
+        "困",
+        "失眠",
+        "枕头",
+        "梦",
+        "梦话",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-013",
+      "text": "梦还没来不是它迟到，是你的枕头把地址写成了煎蛋朝南。",
+      "tone": "surreal",
+      "topic": "睡觉",
+      "tags": [
+        "睡觉",
+        "困",
+        "失眠",
+        "枕头",
+        "梦",
+        "梦话",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-014",
+      "text": "我建议闹钟改用土豆供电，这样响的时候至少能解释为什么起床这么泥泞。",
+      "tone": "surreal",
+      "topic": "睡觉",
+      "tags": [
+        "睡觉",
+        "困",
+        "失眠",
+        "枕头",
+        "梦",
+        "梦话",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-015",
+      "text": "今天的雨下得很方，估计是云朵忘了把输入法切回液体。",
+      "tone": "surreal",
+      "topic": "天气",
+      "tags": [
+        "下雨",
+        "天气",
+        "雨伞",
+        "晴天",
+        "风",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-016",
+      "text": "下雨就该给伞装后视镜，因为每一滴雨都宣称自己是后车。",
+      "tone": "surreal",
+      "topic": "天气",
+      "tags": [
+        "下雨",
+        "天气",
+        "雨伞",
+        "晴天",
+        "风",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-017",
+      "text": "风之所以拐弯，是因为红绿灯正在跟星期五谈判，树叶只是会议纪要。",
+      "tone": "surreal",
+      "topic": "天气",
+      "tags": [
+        "下雨",
+        "天气",
+        "雨伞",
+        "晴天",
+        "风",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-018",
+      "text": "太阳今天晚点了，听说它在东边排队给影子续费。",
+      "tone": "surreal",
+      "topic": "天气",
+      "tags": [
+        "下雨",
+        "天气",
+        "雨伞",
+        "晴天",
+        "风",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-019",
+      "text": "从工位生态学分析，周一应该竖着过，不然周五会从桌边滚下去。",
+      "tone": "surreal",
+      "topic": "工作",
+      "tags": [
+        "上班",
+        "工作",
+        "加班",
+        "打工",
+        "周一",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-020",
+      "text": "这份报表不能用订书机，数字还没成年，订在一起会影响它们迁徙。",
+      "tone": "surreal",
+      "topic": "工作",
+      "tags": [
+        "上班",
+        "工作",
+        "加班",
+        "打工",
+        "周一",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-021",
+      "text": "如果把会议调成微波模式，五分钟就能把一个下午热得原地旋转。",
+      "tone": "surreal",
+      "topic": "工作",
+      "tags": [
+        "上班",
+        "工作",
+        "加班",
+        "打工",
+        "周一",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-022",
+      "text": "打卡机应该配救生圈，因为大家每天都在里面投入一小块上午。",
+      "tone": "surreal",
+      "topic": "工作",
+      "tags": [
+        "上班",
+        "工作",
+        "加班",
+        "打工",
+        "周一",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-023",
+      "text": "这道数学题先不要算，未知数正在冬眠，贸然求解会惊动整片括号。",
+      "tone": "surreal",
+      "topic": "学习",
+      "tags": [
+        "学习",
+        "考试",
+        "作业",
+        "数学",
+        "论文",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-024",
+      "text": "我建议把作业写在地图上，答案就算跑题，也能解释为正常出差。",
+      "tone": "surreal",
+      "topic": "学习",
+      "tags": [
+        "学习",
+        "考试",
+        "作业",
+        "数学",
+        "论文",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-025",
+      "text": "考试前要给橡皮办暂住证，否则它擦掉的知识会被认定为非法搬家。",
+      "tone": "surreal",
+      "topic": "学习",
+      "tags": [
+        "学习",
+        "考试",
+        "作业",
+        "数学",
+        "论文",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-026",
+      "text": "这篇论文逻辑很严密，严密到结论被锁在里面，作者本人也没进去。",
+      "tone": "surreal",
+      "topic": "学习",
+      "tags": [
+        "学习",
+        "考试",
+        "作业",
+        "数学",
+        "论文",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-027",
+      "text": "这个球不能随便扔，它的圆周还在试用期，落地以后容易转正。",
+      "tone": "surreal",
+      "topic": "玩耍",
+      "tags": [
+        "玩",
+        "游戏",
+        "玩具",
+        "球",
+        "无聊",
+        "搞笑",
+        "有趣",
+        "笑话",
+        "整活",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-028",
+      "text": "无聊说明你的大脑正在等一班不存在的电梯，建议先按一下西瓜。",
+      "tone": "surreal",
+      "topic": "玩耍",
+      "tags": [
+        "玩",
+        "游戏",
+        "玩具",
+        "球",
+        "无聊",
+        "搞笑",
+        "有趣",
+        "笑话",
+        "整活",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-029",
+      "text": "我们可以比赛谁先不动，但地板是裁判，它一直偏袒家具。",
+      "tone": "surreal",
+      "topic": "玩耍",
+      "tags": [
+        "玩",
+        "游戏",
+        "玩具",
+        "球",
+        "无聊",
+        "搞笑",
+        "有趣",
+        "笑话",
+        "整活",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-030",
+      "text": "按游戏规定，输了要向空气交一根香蕉作为过路费，赢了负责给香蕉解释。",
+      "tone": "surreal",
+      "topic": "玩耍",
+      "tags": [
+        "玩",
+        "游戏",
+        "玩具",
+        "球",
+        "无聊",
+        "搞笑",
+        "有趣",
+        "笑话",
+        "整活",
+        "抽象"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-031",
+      "text": "这张椅子看起来很可靠，毕竟它四条腿里有三条都学过财务。",
+      "tone": "surreal",
+      "topic": "家具",
+      "tags": [
+        "沙发",
+        "椅子",
+        "桌子",
+        "家具",
+        "坐下",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-032",
+      "text": "沙发不让人起床是有原因的，它按平方米收集星期天，站起来就漏了。",
+      "tone": "surreal",
+      "topic": "家具",
+      "tags": [
+        "沙发",
+        "椅子",
+        "桌子",
+        "家具",
+        "坐下",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-033",
+      "text": "桌子今天比较沉默，应该是抽屉里那群直角还没统一口径。",
+      "tone": "surreal",
+      "topic": "家具",
+      "tags": [
+        "沙发",
+        "椅子",
+        "桌子",
+        "家具",
+        "坐下",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-034",
+      "text": "门把手必须顺时针思考，否则开门时会把昨天的客厅放出来。",
+      "tone": "surreal",
+      "topic": "家具",
+      "tags": [
+        "沙发",
+        "椅子",
+        "桌子",
+        "家具",
+        "坐下",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-035",
+      "text": "蓝牙应该用来连接两片面包，因为信号一弱，早餐就会自动变成夹生的周报。",
+      "tone": "surreal",
+      "topic": "科技",
+      "tags": [
+        "手机",
+        "电脑",
+        "蓝牙",
+        "网络",
+        "充电",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-036",
+      "text": "电脑卡住是因为光标在路口等红灯，重启相当于把整座城市翻面。",
+      "tone": "surreal",
+      "topic": "科技",
+      "tags": [
+        "手机",
+        "电脑",
+        "蓝牙",
+        "网络",
+        "充电",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-037",
+      "text": "手机电量只剩一格，建议把那一格出租给蚂蚁，它们比较会节约面积。",
+      "tone": "surreal",
+      "topic": "科技",
+      "tags": [
+        "手机",
+        "电脑",
+        "蓝牙",
+        "网络",
+        "充电",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-038",
+      "text": "网络慢不是网的问题，是你发出去的句号在海底收费站找零钱。",
+      "tone": "surreal",
+      "topic": "科技",
+      "tags": [
+        "手机",
+        "电脑",
+        "蓝牙",
+        "网络",
+        "充电",
+        "抽象",
+        "胡说"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-039",
+      "text": "明天应该提前一天晾起来，不然刚到早晨就容易有一股星期二的潮味。",
+      "tone": "surreal",
+      "topic": "时间",
+      "tags": [
+        "今天",
+        "明天",
+        "时间",
+        "周末",
+        "迟到",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-040",
+      "text": "我认为星期四必须冷藏，否则周末的保质期会被路过的电梯吃掉。",
+      "tone": "surreal",
+      "topic": "时间",
+      "tags": [
+        "今天",
+        "明天",
+        "时间",
+        "周末",
+        "迟到",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-041",
+      "text": "迟到三分钟不算迟到，是鞋带申请了短期时差，脚踝还没批准。",
+      "tone": "surreal",
+      "topic": "时间",
+      "tags": [
+        "今天",
+        "明天",
+        "时间",
+        "周末",
+        "迟到",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-042",
+      "text": "时钟之所以有十二个数字，是因为十三正在外面给秒针停车。",
+      "tone": "surreal",
+      "topic": "时间",
+      "tags": [
+        "今天",
+        "明天",
+        "时间",
+        "周末",
+        "迟到",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-043",
+      "text": "猫把杯子推下桌不是捣乱，是在抽查重力有没有按时上班。",
+      "tone": "surreal",
+      "topic": "动物",
+      "tags": [
+        "猫",
+        "狗",
+        "小鸟",
+        "动物",
+        "鱼",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-044",
+      "text": "鱼不坐电梯，是因为每一层都要换一次水，物业不同意。",
+      "tone": "surreal",
+      "topic": "动物",
+      "tags": [
+        "猫",
+        "狗",
+        "小鸟",
+        "动物",
+        "鱼",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-045",
+      "text": "小鸟站在电线上开会，主要讨论人类为什么不会把车停在树枝上。",
+      "tone": "surreal",
+      "topic": "动物",
+      "tags": [
+        "猫",
+        "狗",
+        "小鸟",
+        "动物",
+        "鱼",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "surreal-046",
+      "text": "狗摇尾巴是在给空气打发票，所以你一回家就收到整屋子的欢迎报销单。",
+      "tone": "surreal",
+      "topic": "动物",
+      "tags": [
+        "猫",
+        "狗",
+        "小鸟",
+        "动物",
+        "鱼",
+        "抽象",
+        "梦话"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-047",
+      "text": "今天已经做了很多事了，剩下的可以先放一会儿。要不要安静歇几分钟？",
+      "tone": "gentle",
+      "topic": "疲惫",
+      "tags": [
+        "累",
+        "疲惫",
+        "辛苦",
+        "工作",
+        "加班",
+        "休息",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-048",
+      "text": "你不用把最后一点力气也拿来证明自己很努力。我愿意陪你慢下来。",
+      "tone": "gentle",
+      "topic": "疲惫",
+      "tags": [
+        "累",
+        "疲惫",
+        "辛苦",
+        "工作",
+        "加班",
+        "休息",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-049",
+      "text": "累的时候说一句累了就够了，不用再给它写一份理由。",
+      "tone": "gentle",
+      "topic": "疲惫",
+      "tags": [
+        "累",
+        "疲惫",
+        "辛苦",
+        "工作",
+        "加班",
+        "休息",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-050",
+      "text": "先把肩膀松一松吧。今天还没处理完的事，不代表你做得不够好。",
+      "tone": "gentle",
+      "topic": "疲惫",
+      "tags": [
+        "累",
+        "疲惫",
+        "辛苦",
+        "工作",
+        "加班",
+        "休息",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-051",
+      "text": "听起来这件事让你很委屈。想讲的话，我在听；暂时不想讲也可以。",
+      "tone": "gentle",
+      "topic": "难过",
+      "tags": [
+        "难过",
+        "伤心",
+        "哭",
+        "委屈",
+        "不好",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-052",
+      "text": "不需要现在就把心情变好，难过也可以在这里待一会儿。",
+      "tone": "gentle",
+      "topic": "难过",
+      "tags": [
+        "难过",
+        "伤心",
+        "哭",
+        "委屈",
+        "不好",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-053",
+      "text": "你可以说得乱一点，不用把难过整理成一篇清楚的说明。",
+      "tone": "gentle",
+      "topic": "难过",
+      "tags": [
+        "难过",
+        "伤心",
+        "哭",
+        "委屈",
+        "不好",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-054",
+      "text": "今天先不急着找道理。你刚才说的那份失落，我想认真听完。",
+      "tone": "gentle",
+      "topic": "难过",
+      "tags": [
+        "难过",
+        "伤心",
+        "哭",
+        "委屈",
+        "不好",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-055",
+      "text": "一个人待着有时会很空。你想聊今天的小事，还是让我陪你安静一会儿？",
+      "tone": "gentle",
+      "topic": "孤独",
+      "tags": [
+        "孤独",
+        "寂寞",
+        "陪伴",
+        "一个人",
+        "想你",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-056",
+      "text": "想找人说话的时候，可以从最不起眼的一件事开始。",
+      "tone": "gentle",
+      "topic": "孤独",
+      "tags": [
+        "孤独",
+        "寂寞",
+        "陪伴",
+        "一个人",
+        "想你",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-057",
+      "text": "你不必想出一个有趣的话题才来聊天，普通的一天也值得被听见。",
+      "tone": "gentle",
+      "topic": "孤独",
+      "tags": [
+        "孤独",
+        "寂寞",
+        "陪伴",
+        "一个人",
+        "想你",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-058",
+      "text": "如果现在不知道说什么，我们就从你眼前看到的东西聊起吧。",
+      "tone": "gentle",
+      "topic": "孤独",
+      "tags": [
+        "孤独",
+        "寂寞",
+        "陪伴",
+        "一个人",
+        "想你",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-059",
+      "text": "一下子担心这么多事确实很累。我们先挑眼前能处理的一小件，好吗？",
+      "tone": "gentle",
+      "topic": "焦虑",
+      "tags": [
+        "焦虑",
+        "担心",
+        "紧张",
+        "害怕",
+        "明天",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-060",
+      "text": "还没有发生的事，很容易在脑海里变得特别大。可以先慢慢呼吸一下。",
+      "tone": "gentle",
+      "topic": "焦虑",
+      "tags": [
+        "焦虑",
+        "担心",
+        "紧张",
+        "害怕",
+        "明天",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-061",
+      "text": "不用今晚就把整个明天安排妥当，留一点空白也可以。",
+      "tone": "gentle",
+      "topic": "焦虑",
+      "tags": [
+        "焦虑",
+        "担心",
+        "紧张",
+        "害怕",
+        "明天",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-062",
+      "text": "如果你愿意，我们一起分清：哪些已经发生，哪些只是你现在担心的。",
+      "tone": "gentle",
+      "topic": "焦虑",
+      "tags": [
+        "焦虑",
+        "担心",
+        "紧张",
+        "害怕",
+        "明天",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-063",
+      "text": "这次没做好会失落，但它不能替你给整个人下结论。",
+      "tone": "gentle",
+      "topic": "失败",
+      "tags": [
+        "失败",
+        "考试",
+        "学习",
+        "搞砸",
+        "做不到",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-064",
+      "text": "你已经很在意这件事了，不必再靠责备自己来证明。",
+      "tone": "gentle",
+      "topic": "失败",
+      "tags": [
+        "失败",
+        "考试",
+        "学习",
+        "搞砸",
+        "做不到",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-065",
+      "text": "等你缓过来，我们可以一起看看哪里卡住了。现在先歇一下也行。",
+      "tone": "gentle",
+      "topic": "失败",
+      "tags": [
+        "失败",
+        "考试",
+        "学习",
+        "搞砸",
+        "做不到",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-066",
+      "text": "一次结果装不下你全部的努力，也装不下以后所有的可能。",
+      "tone": "gentle",
+      "topic": "失败",
+      "tags": [
+        "失败",
+        "考试",
+        "学习",
+        "搞砸",
+        "做不到",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-067",
+      "text": "如果还睡不着，不必催自己马上入睡。先让身体舒服一点吧。",
+      "tone": "gentle",
+      "topic": "睡眠",
+      "tags": [
+        "睡觉",
+        "晚安",
+        "失眠",
+        "困",
+        "梦",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-068",
+      "text": "晚安。今天没说完的话，可以留到下次慢慢说。",
+      "tone": "gentle",
+      "topic": "睡眠",
+      "tags": [
+        "睡觉",
+        "晚安",
+        "失眠",
+        "困",
+        "梦",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-069",
+      "text": "今晚不需要再完成什么了，给自己留一点安静的时间。",
+      "tone": "gentle",
+      "topic": "睡眠",
+      "tags": [
+        "睡觉",
+        "晚安",
+        "失眠",
+        "困",
+        "梦",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-070",
+      "text": "希望你接下来的休息能轻松一点，不用连梦里都赶路。",
+      "tone": "gentle",
+      "topic": "睡眠",
+      "tags": [
+        "睡觉",
+        "晚安",
+        "失眠",
+        "困",
+        "梦",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-071",
+      "text": "你不需要一直表现得很厉害，平常的样子也值得被认真对待。",
+      "tone": "gentle",
+      "topic": "被喜欢",
+      "tags": [
+        "喜欢",
+        "温柔",
+        "可爱",
+        "自卑",
+        "认可",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-072",
+      "text": "你刚才那个小小的想法很有意思，我想再听你多讲一点。",
+      "tone": "gentle",
+      "topic": "被喜欢",
+      "tags": [
+        "喜欢",
+        "温柔",
+        "可爱",
+        "自卑",
+        "认可",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-073",
+      "text": "说话慢一点、偶尔停下来，都不会让这段聊天变得不值得。",
+      "tone": "gentle",
+      "topic": "被喜欢",
+      "tags": [
+        "喜欢",
+        "温柔",
+        "可爱",
+        "自卑",
+        "认可",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-074",
+      "text": "别人怎么评价你是一件事，你此刻的感受也同样值得被照顾。",
+      "tone": "gentle",
+      "topic": "被喜欢",
+      "tags": [
+        "喜欢",
+        "温柔",
+        "可爱",
+        "自卑",
+        "认可",
+        "安慰"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-075",
+      "text": "如果忙得忘了吃饭，先给自己留一点吃东西的时间吧。",
+      "tone": "gentle",
+      "topic": "日常",
+      "tags": [
+        "吃饭",
+        "饿",
+        "生活",
+        "温柔",
+        "下雨",
+        "今天"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-076",
+      "text": "今天有没有哪怕一件让你舒服一点的小事？没有也没关系，我们可以随便聊聊。",
+      "tone": "gentle",
+      "topic": "日常",
+      "tags": [
+        "吃饭",
+        "饿",
+        "生活",
+        "温柔",
+        "下雨",
+        "今天"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-077",
+      "text": "下雨的时候，能找个舒服的地方坐一会儿也很好。",
+      "tone": "gentle",
+      "topic": "日常",
+      "tags": [
+        "吃饭",
+        "饿",
+        "生活",
+        "温柔",
+        "下雨",
+        "今天"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-078",
+      "text": "你愿意分享这些小事，我很愿意听。普通日子也有很多值得留意的细节。",
+      "tone": "gentle",
+      "topic": "日常",
+      "tags": [
+        "吃饭",
+        "饿",
+        "生活",
+        "温柔",
+        "下雨",
+        "今天"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-079",
+      "text": "好，那我们先不聊这件事。你可以选一个自己舒服的话题。",
+      "tone": "gentle",
+      "topic": "边界",
+      "tags": [
+        "安静",
+        "别说",
+        "停止",
+        "不想",
+        "拒绝",
+        "陪伴"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-080",
+      "text": "不想回答就不用回答，我们可以停在这里。",
+      "tone": "gentle",
+      "topic": "边界",
+      "tags": [
+        "安静",
+        "别说",
+        "停止",
+        "不想",
+        "拒绝",
+        "陪伴"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-081",
+      "text": "明白，我会少说一点。你想继续的时候再告诉我。",
+      "tone": "gentle",
+      "topic": "边界",
+      "tags": [
+        "安静",
+        "别说",
+        "停止",
+        "不想",
+        "拒绝",
+        "陪伴"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-082",
+      "text": "你可以改变主意，不需要为了让我满意而继续聊天。",
+      "tone": "gentle",
+      "topic": "边界",
+      "tags": [
+        "安静",
+        "别说",
+        "停止",
+        "不想",
+        "拒绝",
+        "陪伴"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-083",
+      "text": "做到了呀！你最想先庆祝哪一部分？我想听你讲讲。",
+      "tone": "gentle",
+      "topic": "庆祝",
+      "tags": [
+        "开心",
+        "成功",
+        "做到了",
+        "高兴",
+        "分享",
+        "庆祝"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-084",
+      "text": "这个进展很值得开心，哪怕在别人看来只是小事。",
+      "tone": "gentle",
+      "topic": "庆祝",
+      "tags": [
+        "开心",
+        "成功",
+        "做到了",
+        "高兴",
+        "分享",
+        "庆祝"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-085",
+      "text": "听到你这么高兴，我也想跟着认真庆祝一下。",
+      "tone": "gentle",
+      "topic": "庆祝",
+      "tags": [
+        "开心",
+        "成功",
+        "做到了",
+        "高兴",
+        "分享",
+        "庆祝"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    },
+    {
+      "id": "gentle-086",
+      "text": "今天这份开心可以多停一会儿，不必立刻开始担心下一关。",
+      "tone": "gentle",
+      "topic": "庆祝",
+      "tags": [
+        "开心",
+        "成功",
+        "做到了",
+        "高兴",
+        "分享",
+        "庆祝"
+      ],
+      "source_id": "original",
+      "kind": "original"
+    }
+  ]
+}
